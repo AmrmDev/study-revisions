@@ -1,15 +1,15 @@
-# Revisões de System Design
+# Study Revisions
 
-Minhas revisões de system design e backend para entrevistas internacionais. Teoria primeiro, prática depois: cada arquivo é o que eu estudei, os gaps que encontrei e as frases prontas para explicar em inglês.
+My study revisions on system design and backend engineering for international interviews. Theory first, practice after: each file covers what I studied, the gaps I found, and ready-to-say phrases for explaining it in interviews.
 
-## Conteúdo
+## Contents
 
-- [System design: fundamentos](system-design-fundamentos.md) — latency vs throughput, scale up vs horizontal scaling, load balancer, stateless, cache, réplicas, sharding e consistent hashing.
-- [Idempotência, race condition e escrita atômica](idempotencia-race-condition-escrita-atomica.md) — gaps do mock de 21/12/2026 e como fechar cada resposta com a solução.
+- [System design fundamentals](system-design-fundamentals.md) — latency vs throughput, scale up vs horizontal scaling, load balancer, stateless servers, cache, replicas, sharding and consistent hashing.
+- [Idempotency, race conditions and atomic writes](idempotency-race-conditions-atomic-writes.md) — gaps from my mock interview and how to close each answer with the solution.
 
-## Método
+## Method
 
-1. Assisto a teoria em vídeo.
-2. Dou aula pro vento: explico em voz alta, em inglês, sem olhar.
-3. Onde travo, anoto o gap aqui.
-4. Pratico com mock até fechar cada resposta sozinho.
+1. Watch the theory on video.
+2. Teach it to the wind: explain it out loud, in English, without looking.
+3. Wherever I get stuck, I write the gap down here.
+4. Practice with mock interviews until I can close every answer on my own.
