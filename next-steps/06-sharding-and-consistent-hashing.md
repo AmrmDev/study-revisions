@@ -21,3 +21,7 @@ Why user_id modulo shard count remaps almost every key when a shard is added. Ex
 - Can I explain the problem this solves in one sentence?
 - Can I name the tradeoff it creates?
 - Can I say what breaks first when it fails?
+
+## Watch
+
+- [What Is Consistent Hashing and Where Is It Used?](https://www.youtube.com/watch?v=zaRkONvyGr8) by Gaurav Sen (YouTube, in English). Watch it first, then teach the topic to the wind.
