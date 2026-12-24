@@ -21,3 +21,7 @@ Designing notifications or chat for 100k concurrent connections. Explain it out 
 - Can I explain the problem this solves in one sentence?
 - Can I name the tradeoff it creates?
 - Can I say what breaks first when it fails?
+
+## Watch
+
+- [Polling vs Long Polling vs SSE vs WebSockets Explained](https://www.youtube.com/watch?v=zSFrVSHJ-R0) by System Design Bites (YouTube, in English). Watch it first, then teach the topic to the wind.
