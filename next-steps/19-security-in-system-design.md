@@ -21,3 +21,7 @@ Where auth lives in a microservices system and what each service must verify its
 - Can I explain the problem this solves in one sentence?
 - Can I name the tradeoff it creates?
 - Can I say what breaks first when it fails?
+
+## Watch
+
+- [Authentication Explained: OAuth 2.0, JWT, Sessions & Refresh Tokens](https://www.youtube.com/watch?v=s6PUIu0qYGo) by Techly Yours (YouTube, in English). Watch it first, then teach the topic to the wind.
