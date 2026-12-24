@@ -21,3 +21,7 @@ Estimate before designing: users, actions per day, peak factor, data size per re
 - Can I explain the problem this solves in one sentence?
 - Can I name the tradeoff it creates?
 - Can I say what breaks first when it fails?
+
+## Watch
+
+- [Back-Of-The-Envelope Estimation / Capacity Planning](https://www.youtube.com/watch?v=UC5xf8FbdJc) by ByteByteGo (YouTube, in English). Watch it first, then teach the topic to the wind.
