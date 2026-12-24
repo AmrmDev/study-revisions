@@ -21,3 +21,7 @@ The full Pix-style flow with retry, concurrency and crash, told as one story. Ex
 - Can I explain the problem this solves in one sentence?
 - Can I name the tradeoff it creates?
 - Can I say what breaks first when it fails?
+
+## Watch
+
+- [Design Stripe: System Design Interview](https://www.youtube.com/watch?v=djc2vfpCvso) by TechPrep (YouTube, in English). Watch it first, then teach the topic to the wind.
