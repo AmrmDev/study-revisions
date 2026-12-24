@@ -21,3 +21,7 @@ Which reads can tolerate stale data in a payments system and which cannot. Expla
 - Can I explain the problem this solves in one sentence?
 - Can I name the tradeoff it creates?
 - Can I say what breaks first when it fails?
+
+## Watch
+
+- [Distributed Consensus and Data Replication Strategies on the Server](https://www.youtube.com/watch?v=GeGxgmPTe4c) by Gaurav Sen (YouTube, in English). Watch it first, then teach the topic to the wind.
