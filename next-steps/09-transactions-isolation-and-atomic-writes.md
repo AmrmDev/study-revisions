@@ -21,3 +21,7 @@ Two transfers racing on one balance, and why atomicity does not cover an externa
 - Can I explain the problem this solves in one sentence?
 - Can I name the tradeoff it creates?
 - Can I say what breaks first when it fails?
+
+## Watch
+
+- [Relational Database ACID Transactions (Explained by Example)](https://www.youtube.com/watch?v=pomxJOFVcQs) by Hussein Nasser (YouTube, in English). Watch it first, then teach the topic to the wind.
