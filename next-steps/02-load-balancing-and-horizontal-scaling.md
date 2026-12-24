@@ -21,3 +21,7 @@ Why sessions cannot live in server memory once there is more than one server. Ex
 - Can I explain the problem this solves in one sentence?
 - Can I name the tradeoff it creates?
 - Can I say what breaks first when it fails?
+
+## Watch
+
+- [Scalability Simply Explained in 10 Minutes](https://www.youtube.com/watch?v=EWS_CIxttVw) by ByteByteGo (YouTube, in English). Watch it first, then teach the topic to the wind.
