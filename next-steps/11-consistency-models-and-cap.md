@@ -21,3 +21,7 @@ What your system chooses during a network partition, in a payments context. Expl
 - Can I explain the problem this solves in one sentence?
 - Can I name the tradeoff it creates?
 - Can I say what breaks first when it fails?
+
+## Watch
+
+- [CAP Theorem Simplified](https://www.youtube.com/watch?v=BHqjEjzAicA) by ByteByteGo (YouTube, in English). Watch it first, then teach the topic to the wind.
