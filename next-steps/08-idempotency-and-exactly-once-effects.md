@@ -21,3 +21,7 @@ Timeout after charge, client retry, duplicate webhooks: one effect, many deliver
 - Can I explain the problem this solves in one sentence?
 - Can I name the tradeoff it creates?
 - Can I say what breaks first when it fails?
+
+## Watch
+
+- [Designing Idempotent API Endpoints for Payments at Stripe](https://www.youtube.com/watch?v=J2IcD9FZvZU) by Arpit Bhayani (YouTube, in English). Watch it first, then teach the topic to the wind.
