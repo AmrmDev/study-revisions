@@ -21,3 +21,7 @@ Designing a payments API a client can retry safely and evolve without breaking. 
 - Can I explain the problem this solves in one sentence?
 - Can I name the tradeoff it creates?
 - Can I say what breaks first when it fails?
+
+## Watch
+
+- [API Versioning Explained Simply](https://www.youtube.com/watch?v=C4JHs87pQ7M) by The Architecture Layer (YouTube, in English). Watch it first, then teach the topic to the wind.
