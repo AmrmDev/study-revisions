@@ -21,3 +21,7 @@ When an index helps, when it hurts writes, and how to prove it with a query plan
 - Can I explain the problem this solves in one sentence?
 - Can I name the tradeoff it creates?
 - Can I say what breaks first when it fails?
+
+## Watch
+
+- [B-Tree vs B+Tree in Production Database Systems](https://www.youtube.com/watch?v=a1Z40OC553Y) by Hussein Nasser (YouTube, in English). Watch it first, then teach the topic to the wind.
