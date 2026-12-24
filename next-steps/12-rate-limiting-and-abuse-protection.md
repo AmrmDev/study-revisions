@@ -21,3 +21,7 @@ Designing a rate limiter that works across many servers. Explain it out loud, in
 - Can I explain the problem this solves in one sentence?
 - Can I name the tradeoff it creates?
 - Can I say what breaks first when it fails?
+
+## Watch
+
+- [Rate Limiter System Design: Token Bucket, Leaky Bucket, Scaling](https://www.youtube.com/watch?v=YXkOdWBwqaA) by ByteByteGo (YouTube, in English). Watch it first, then teach the topic to the wind.
