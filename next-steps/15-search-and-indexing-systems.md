@@ -21,3 +21,7 @@ Why LIKE queries die at scale and how search stays fresh. Explain it out loud, i
 - Can I explain the problem this solves in one sentence?
 - Can I name the tradeoff it creates?
 - Can I say what breaks first when it fails?
+
+## Watch
+
+- [How Search Works (and Why Embeddings Changed Everything)](https://www.youtube.com/watch?v=fCLkti0VUAY) by sudoCode (YouTube, in English). Watch it first, then teach the topic to the wind.
