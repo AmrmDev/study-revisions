@@ -21,3 +21,7 @@ Moving money across services without a distributed transaction. Explain it out l
 - Can I explain the problem this solves in one sentence?
 - Can I name the tradeoff it creates?
 - Can I say what breaks first when it fails?
+
+## Watch
+
+- [Saga Pattern Explained: How Microservices Handle a Distributed Transaction](https://www.youtube.com/watch?v=G893Sn1phwU) by Pixelain (YouTube, in English). Watch it first, then teach the topic to the wind.
