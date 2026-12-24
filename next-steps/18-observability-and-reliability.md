@@ -21,3 +21,7 @@ How you know the system is broken before users tell you, and how you debug a pay
 - Can I explain the problem this solves in one sentence?
 - Can I name the tradeoff it creates?
 - Can I say what breaks first when it fails?
+
+## Watch
+
+- [Monitoring and Logging Explained: Logs, Metrics, Traces, Alerts and SLOs](https://www.youtube.com/watch?v=ZdN3QlSoGQI) by CodeFlow Daily (YouTube, in English). Watch it first, then teach the topic to the wind.
