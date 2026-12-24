@@ -21,3 +21,7 @@ What breaks when the cache dies and every request hits the database at once. Exp
 - Can I explain the problem this solves in one sentence?
 - Can I name the tradeoff it creates?
 - Can I say what breaks first when it fails?
+
+## Watch
+
+- [Cache Systems Every Developer Should Know](https://www.youtube.com/watch?v=dGAgxozNWFE) by ByteByteGo (YouTube, in English). Watch it first, then teach the topic to the wind.
