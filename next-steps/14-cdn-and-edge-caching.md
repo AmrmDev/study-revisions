@@ -21,3 +21,7 @@ What belongs at the edge and what must never be cached. Explain it out loud, in 
 - Can I explain the problem this solves in one sentence?
 - Can I name the tradeoff it creates?
 - Can I say what breaks first when it fails?
+
+## Watch
+
+- [What Is a CDN? How Does It Work?](https://www.youtube.com/watch?v=RI9np1LWzqw) by ByteByteGo (YouTube, in English). Watch it first, then teach the topic to the wind.
